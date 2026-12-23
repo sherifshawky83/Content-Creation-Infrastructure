@@ -22,7 +22,7 @@ python -m piper --model ar_JO-kareem-medium --output_file voice.wav < script.txt
 pip install kokoro soundfile
 ```
 
-### Coqui TTS (MPL-2.0)
+### Coqui TTS (MPL-2.0) — خارج القاعدة
 أصوات متعددة ولغات كتير، وإمكانية تدريب صوت.
 
 ```bash
@@ -44,7 +44,7 @@ whisper voice.mp3 --language ar --model medium --output_format srt
 pip install faster-whisper
 ```
 
-### WhisperX (BSD)
+### WhisperX (BSD-2) — خارج القاعدة
 تفريغ بتوقيت دقيق لكل كلمة، مناسب للترجمة المحروقة على الفيديو.
 ```bash
 pip install whisperx
@@ -59,10 +59,10 @@ pip install -U demucs
 demucs --two-stems=vocals input.mp3
 ```
 
-### RNNoise (BSD-3)
+### RNNoise (BSD-3) — خارج القاعدة
 إزالة ضوضاء الخلفية من التسجيل.
 
-### Audacity (GPL-2.0)
+### Audacity (GPL-3.0)
 تحرير يدوي: قص، إزالة نويز، ضبط المستوى.
 ```bash
 sudo apt install audacity
