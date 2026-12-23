@@ -39,7 +39,7 @@ rembg i product.jpg product_no_bg.png
 
 ## 3) تكبير الصور
 
-### Real-ESRGAN (BSD-3)
+### Real-ESRGAN (BSD-3) — خارج القاعدة
 تكبير بدون فقدان جودة، مفيد لصور المنتجات والثمبنيل.
 
 ## 4) تحرير وتصميم
@@ -47,7 +47,7 @@ rembg i product.jpg product_no_bg.png
 - GIMP (GPL-3.0): تحرير صور كامل.
 - Krita (GPL-3.0): رسم وتحرير رسومات.
 - Inkscape (GPL-2.0): رسومات فيكتور و SVG (لوجوهات وأيقونات).
-- ImageMagick: تحويل وتغيير مقاسات بالأوامر.
+- ImageMagick (ImageMagick License — خارج القاعدة): تحويل وتغيير مقاسات بالأوامر.
   ```bash
   magick input.png -resize 1080x1080 output.png
   ```
