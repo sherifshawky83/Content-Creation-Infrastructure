@@ -20,7 +20,7 @@ ollama run qwen2.5
 
 بيستخدم في: توليد 10 أفكار في موضوع معين، تحويل الفكرة لسكريبت، تحسين السكريبت، كتابة وصف الفيديو والهاشتاجات.
 
-### Open WebUI (MIT)
+### Open WebUI (Open WebUI License) — خارج القاعدة
 واجهة زي الشات جوه المتصفح، بتشتغل على نفس موديلات Ollama.
 
 ```bash
@@ -28,7 +28,7 @@ pip install open-webui
 open-webui serve
 ```
 
-### yt-dlp (Unlicense)
+### yt-dlp (Unlicense) — خارج القاعدة
 تنزيل فيديو أو صوت من الإنترنت للمراجعة أو الاقتباس.
 
 ```bash
