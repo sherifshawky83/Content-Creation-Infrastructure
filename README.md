@@ -1,5 +1,6 @@
 # البنية التحتية لصناعة المحتوى
 
+
 مستودع واحد فيه كل الأدوات المجانية المفتوحة المصدر اللي بنستخدمها في صناعة المحتوى: من الفكرة والسكريبت، للصوت والتعليق، للصور والتصميم، للمونتاج والترجمة.
 
 الهدف إن أي محتوى جديد (فيديو، صوت، صورة، نص) يبدأ من هنا، بنفس الأدوات ونفس الخطوات، بدل ما ندوّر كل مرة من الأول.
@@ -37,37 +38,58 @@
 | الأداة | الترخيص | بتعمل إيه | المجلد |
 | --- | --- | --- | --- |
 | Ollama | MIT | موديلات لغوية محلية للكتابة والأفكار | Scripts |
-| Open WebUI | MIT | واجهة سهلة للموديلات المحلية | Scripts |
-| yt-dlp | Unlicense | تنزيل فيديو/صوت للمراجعة والاقتباس | Scripts |
+| Open WebUI | Open WebUI License — خارج القاعدة | واجهة سهلة للموديلات المحلية | Scripts |
+| yt-dlp | Unlicense — خارج القاعدة | تنزيل فيديو/صوت للمراجعة والاقتباس | Scripts |
 | Piper | MIT | تحويل النص لصوت سريع وخفيف | Audio |
 | Kokoro | Apache-2.0 | تحويل نص لصوت بجودة أعلى | Audio |
-| Coqui TTS | MPL-2.0 | TTS متقدم وأصوات متعددة | Audio |
+| Coqui TTS | MPL-2.0 — خارج القاعدة | TTS متقدم وأصوات متعددة | Audio |
 | Whisper | MIT | تفريغ الكلام لنص بدقة عالية | Audio |
 | faster-whisper | MIT | نفس Whisper بس أسرع وأخف | Audio |
-| WhisperX | BSD | تفريغ مع توقيت دقيق لكل كلمة | Audio |
+| WhisperX | BSD-2 — خارج القاعدة | تفريغ مع توقيت دقيق لكل كلمة | Audio |
 | Demucs | MIT | فصل الغنا عن الموسيقى وتنقية الصوت | Audio |
-| RNNoise | BSD-3 | إزالة ضوضاء الخلفية | Audio |
-| Audacity | GPL-2.0 | تحرير وتنقية الصوت يدويًا | Audio |
+| RNNoise | BSD-3 — خارج القاعدة | إزالة ضوضاء الخلفية | Audio |
+| Audacity | GPL-3.0 | تحرير وتنقية الصوت يدويًا | Audio |
 | SoX | GPL-2.0 | تحويل وتقطيع الصوت بالأوامر | Audio |
 | ComfyUI | GPL-3.0 | توليد صور بسير عمل مرن | Visuals |
 | Stable Diffusion WebUI | AGPL-3.0 | توليد صور من نص | Visuals |
 | Fooocus | GPL-3.0 | توليد صور بسهولة بدون إعدادات | Visuals |
 | FLUX.1-schnell | Apache-2.0 | موديل صور سريع مفتوح | Visuals |
 | rembg | MIT | إزالة خلفية الصور | Visuals |
-| Real-ESRGAN | BSD-3 | تكبير الصور بدون فقدان جودة | Visuals |
+| Real-ESRGAN | BSD-3 — خارج القاعدة | تكبير الصور بدون فقدان جودة | Visuals |
 | GIMP | GPL-3.0 | تحرير صور كامل | Visuals |
 | Krita | GPL-3.0 | رسم وتحرير رسومات | Visuals |
 | Inkscape | GPL-2.0 | رسومات فيكتور و SVG | Visuals |
-| ImageMagick | ImageMagick License | تحويل ومعالجة صور بالأوامر | Visuals |
+| ImageMagick | ImageMagick License — خارج القاعدة | تحويل ومعالجة صور بالأوامر | Visuals |
 | Pillow | MIT-CMU | معالجة صور من بايثون | Visuals |
-| FFmpeg | LGPL-2.1+ | المونتاج والتحويل والترجمة والتصدير | Video_Automation |
+| FFmpeg | LGPL-2.1+ — خارج القاعدة | المونتاج والتحويل والترجمة والتصدير | Video_Automation |
 | MoviePy | MIT | مونتاج برمجي من بايثون | Video_Automation |
-| Auto-Editor | Unlicense | قص السكات الصامتة آليًا | Video_Automation |
+| Auto-Editor | Unlicense — خارج القاعدة | قص السكات الصامتة آليًا | Video_Automation |
 | Manim | MIT | رسوم متحركة تعليمية | Video_Automation |
-| Aegisub | BSD-3 | تحرير ملفات الترجمة | Video_Automation |
-| Subtitle Edit | GPL-3.0 | تحرير وترجمة ومزامنة الترجمات | Video_Automation |
+| Aegisub | BSD-3 — خارج القاعدة | تحرير ملفات الترجمة | Video_Automation |
+| Subtitle Edit | MIT | تحرير وترجمة ومزامنة الترجمات | Video_Automation |
 | OBS Studio | GPL-2.0 | تسجيل الشاشة والبث | Video_Automation |
 | Shotcut | GPL-3.0 | مونتاج بواجهة رسومية | Video_Automation |
+
+## حالة التراخيص
+
+- 22 أداة من 32 بترخيص MIT أو Apache-2.0 أو GPL — مطابقة للقاعدة (بحسب AGPL-3.0 ضمن عائلة GPL، وMIT-CMU ضمن عائلة MIT).
+- 10 أدوات بتراخيص حرة تانية: Unlicense، BSD، MPL-2.0، LGPL، ImageMagick License، Open WebUI License. كلها مجانية ومفتوحة المصدر ومسموح استخدامها التجاري، بس مش من التلاتة اللي حددناها، فمعلمة «خارج القاعدة» في الجدول.
+- التراخيص المكتوبة هنا متأكدة من ملف الرخصة في كل مشروع نفسه.
+
+### بدائل مطابقة للقاعدة
+
+| الأداة (خارج القاعدة) | البديل المطابق | ملاحظة |
+| --- | --- | --- |
+| yt-dlp | مفيش بديل مطابق بنفس القوة | FFmpeg ينزّل من رابط مباشر بس. سايبين yt-dlp للتنزيل للمراجعة والاقتباس بس |
+| Auto-Editor | MoviePy (MIT) + pydub (MIT) | أو silencedetect في FFmpeg |
+| ImageMagick | Pillow (MIT-CMU) | كفاية لمعالجة وتحويل الصور من بايثون |
+| Open WebUI | Ollama (MIT) + واجهة MIT زي LibreChat | Ollama لوحده فيه API وواجهة أوامر |
+| Coqui TTS | Piper (MIT) أو Kokoro (Apache-2.0) | موجودين أصلاً في مجلد Audio |
+| WhisperX | faster-whisper (MIT) | بيدّي توقيت لكل كلمة برضه |
+| RNNoise | noisereduce (MIT) أو Demucs (MIT) | تنقية ضوضاء من بايثون |
+| Real-ESRGAN | مفيش بديل مطابق بنفس الجودة | سايبينها معلّمة لحد ما تقرر |
+| Aegisub | Subtitle Edit (MIT) | يفتح ملفات الترجمة ويظبط التوقيت |
+| FFmpeg | نسخة GPL build من FFmpeg | LGPL حر ومسموح تجاريًا، ونسخة GPL تدخل القاعدة حرفيًا |
 
 ## المتطلبات الأساسية
 
